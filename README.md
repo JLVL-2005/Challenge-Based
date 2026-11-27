@@ -19,7 +19,7 @@ El sistema administra **libros** (entidad fuerte) y sus **ejemplares físicos** 
 | 1 | Prompt maestro, iteraciones, modelo ER y script SQL | ✅ Completada |
 | 2 | Aplicación CRUD (PHP, Bootstrap 5, JS, MySQL) | ✅ Completada y probada |
 | 3 | Pruebas, capturas, README y guía editable | ✅ Completada |
-| 4 | Exportación final a PDF y ZIP de entrega | ⏳ A cargo del autor |
+
 
 ## Capturas
 
