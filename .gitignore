@@ -1,0 +1,21 @@
+# Credenciales locales y secretos
+config/config.local.php
+.env
+.env.local
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Registros y temporales
+*.log
+*.tmp
+/tmp/
+
+# Editores
+.vscode/
+.idea/
+
+# Empaquetados de entrega (no se versionan)
+*.zip
