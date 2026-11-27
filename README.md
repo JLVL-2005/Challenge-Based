@@ -12,17 +12,6 @@ El sistema administra **libros** (entidad fuerte) y sus **ejemplares físicos** 
 
 **Temática:** biblioteca académica.
 
-## Estado del proyecto
-
-| Fase | Contenido | Estado |
-|---|---|---|
-| 1 | Prompt maestro, iteraciones, modelo ER y script SQL | ✅ Completada |
-| 2 | Aplicación CRUD (PHP, Bootstrap 5, JS, MySQL) | ✅ Completada y probada |
-| 3 | Pruebas, capturas, README y guía editable | ✅ Completada |
-
-
-## Capturas
-
 | Catálogo | Formulario |
 |---|---|
 | ![Catálogo](docs/capturas/01-catalogo.png) | ![Formulario](docs/capturas/02-formulario.png) |
