@@ -214,6 +214,8 @@ El plan y los resultados están en [`docs/PRUEBAS.md`](docs/PRUEBAS.md). Se vali
 - [Prompt maestro e iteraciones](docs/PROMPT.md)
 - [Modelo entidad-relación](docs/MODELO_ER.md)
 - [Plan y resultados de pruebas](docs/PRUEBAS.md)
+- [Guía editable en Word](docs/Guia_Proyecto_Biblioteca.docx)
+- [Capturas de la aplicación y del repositorio](docs/capturas/)
 
 ## Autor
 
